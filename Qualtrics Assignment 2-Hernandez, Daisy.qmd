@@ -1,0 +1,78 @@
+---
+title: "Qualtrics Assignment 2: Social Media Opinion Leader Experimental Design"
+author: "Daisy Hernandez"
+date: today
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+## Overview
+
+This report documents my work on the Social Media Opinion Leader study. I imported the provided .qsf file into Qualtrics, kept the project name "Social Media Opinion Leader-Experimental Design," and completed three tasks: (1) randomly assigning participants to one of two ad conditions, (2) redesigning Q2.2 to capture time spent on each social media platform separately, and (3) making additional improvements to the questionnaire.
+
+## Task 1: Random Assignment with Randomizer and Branch
+
+The study compares two treatments, a social media review (block "social_media_review") and a traditional advertisement (block "ads"). To make the two groups equivalent on average, each participant must see only one of the two treatments, assigned at random, in a between-subjects design.
+
+In the Survey Flow, I placed a **Randomizer** directly after the "id" embedded data, the earliest point once a participant enters the survey. The Randomizer contains two Embedded Data elements that set the field `condition` to either `social_media_review` or `ads`. It is set to randomly present **1** element and to **evenly present elements**, so roughly half of the participants fall into each condition.
+
+Later in the flow, two **Branch** elements route each participant to the correct treatment:
+
+- If `condition` is equal to `social_media_review`, show the social_media_review block.
+- If `condition` is equal to `ads`, show the ads block.
+
+All participants then continue to the **DV** block, so both groups answer the same dependent variable questions regardless of the ad they saw. Because `condition` is saved as embedded data, each response also records which treatment the participant received, which is needed for the analysis. I previewed the survey several times to confirm that participants are assigned to both conditions.
+
+![Survey Flow, part 1](flow-1.png)
+
+![Survey Flow, part 2](flow-2.png)
+
+## Task 2: Improving Q2.2 with Carry Forward
+
+The original Q2.2 asked how often participants use social media platforms overall. Because it combined all platforms into one answer, it could not tell us how much time is spent on each platform. Its answer ranges also overlapped (for example, "3-4 hours" and "4-5 hours").
+
+I solved this in two steps:
+
+1. **Q2.2** now asks, "Which of the following social media platforms do you use? (Select all that apply.)" I changed it to **multiple answer** so participants can select every platform they use, and I added an "Other (please specify)" option with text entry.
+2. **Q2.2b** is a new matrix question that uses **Carry Forward Choices > Selected Choices from Q2.2**. Each participant sees only the platforms they selected and rates daily time spent on each, using answer ranges that do not overlap.
+
+Compared with a series of piped text questions with display logic, carry forward is simpler because one question handles every platform automatically, and it is easier to maintain if platforms are added later.
+
+![Q2.2 set to multiple answer](q22-multi.png)
+
+![Q2.2b with Carry Forward from Q2.2](q22b-carry.png)
+
+![Preview: only the selected platforms appear](q22b-preview.png)
+
+## Task 3: Additional Improvements
+
+### Improvement 1: Corrected typos and unclear wording
+
+I corrected "Celebritries" to "Celebrities" in four questions, "What is you Ethnicity?" to "What is your ethnicity?", "the reviewer, reviewer" to "the review, the reviewer", "finalizing you purchase" to "finalizing your purchase", "recommendations from to purchase" to "recommendations when purchasing", and the block name "Purchasing Behaivor" to "Purchasing Behavior." Errors like these make a survey look unprofessional and can confuse participants, which lowers data quality.
+
+![Corrected wording](imp-typos.png)
+
+### Improvement 2: Recoded likelihood scales so higher means more
+
+Q2.3, Q2.4, Q8.5, and Q8.6 originally coded "Very likely" as 1 and "Very unlikely" as 5, with the numbers printed in the labels. I removed the numbers from the labels and used **Recode Values** so that Very likely = 5 and Very unlikely = 1. Now a higher number always means a stronger response, which avoids reverse coding later in SPSS or R and reduces analysis errors.
+
+![Recode values for likelihood scale](imp-recode.png)
+
+### Improvement 3: Fixed a non-ordinal frequency scale
+
+In Q4.4, the original scale was Never, Sometimes, About half the time, Most of the time, Frequently. "Frequently" is not clearly higher than "Most of the time," so the order was inconsistent. I replaced it with a clearly ordered scale: Never, Rarely, Sometimes, Often, Always.
+
+![Revised frequency scale](imp-scale.png)
+
+### Improvement 4: Inclusive gender question and data protection
+
+I reworded "Your sex: (please check one)" to "What is your gender?" and added "Non-binary / third gender" and "Prefer not to say," so every participant can answer accurately. I also turned on **Prevent Ballot Box Stuffing** in Survey Options so the same person cannot submit multiple responses and bias the experiment.
+
+![Revised gender question](imp-gender.png)
+
+## Appendix
+
+- GitHub Repo: <https://github.com/daisyxhernandez20-oss/qualtrics-assignment-2>
+- GitHub Pages: <https://daisyxhernandez20-oss.github.io/qualtrics-assignment-2/> 
