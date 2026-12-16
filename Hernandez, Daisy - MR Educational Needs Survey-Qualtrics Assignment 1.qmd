@@ -1,0 +1,32 @@
+---
+title: "MR Educational Needs Survey: Qualtrics Assignment #1"
+author: "Daisy Hernandez"
+date: today
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+## Qualtrics Project Main Page
+
+The screenshot below shows my completed Qualtrics survey, "Hernandez, Daisy - Survey of Educational Needs of MR Professionals," saved in my class folder and shared with Professor Jae Jung (jmjung). The survey has 56 questions organized into five blocks: Cover Page, Market Research Industry and Profession, Educational Needs, GCMR Program, and Demographics.
+
+![Main page of my Qualtrics project](qualtrics-main-page.png)
+
+## Summary of Functions Added
+
+- Skip logic on Q1.1 and Q1.2 to end the survey for participants who decline or lack market research experience
+- Display logic on Q3.7, Q3.9, Q4.9, Q5.6, Q5.7, Q5.8, Q5.12, and Q5.13
+- Side by Side format for Q3.2 through Q3.5 (researchers and salespersons)
+- Dropdown lists for Q2.4 and Q5.11
+- Content validation for numbers on Q2.8 and email on Q5.15
+- Text entry boxes for all "Other (please specify)" choices
+- Essay boxes for Q4.14, Q4.15, and Q5.14
+- Recode values so the highest magnitude has the highest number, with "Don't know" options excluded from analysis
+- Block numbering through Auto-number questions
+
+## Appendix
+
+- GitHub Repo: <https://github.com/daisyxhernandez20-oss/qualtrics-assignment-1>
+- GitHub Pages: <https://daisyxhernandez20-oss.github.io/qualtrics-assignment-1/>
