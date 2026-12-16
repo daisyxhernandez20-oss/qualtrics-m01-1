@@ -1,0 +1,43 @@
+---
+title: "Qualtrics M01-1: Designing a Survey"
+subtitle: "Survey of Educational Needs of MR Professionals (Rough Draft)"
+author: "Daisy Hernandez"
+date: today
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+## Overview
+
+For this module, I created a Cal Poly Pomona Qualtrics account, upgraded it to the CBA group, and started building a Qualtrics version of the Survey of Educational Needs for MR Professionals from the Word version. My project is named "Hernandez, Daisy - Survey of Educational Needs of MR Professionals." This rough draft includes the questions I have transferred so far, along with formatting adjustments such as a larger survey title and bolded section headings and instructions. I will continue adding question numbers, recode values, skip logic, and display logic as I complete Qualtrics Assignment #1.
+
+## 1. Proof of Sharing the Qualtrics Survey
+
+The screenshot below shows that I shared my Qualtrics project with Professor Jae Jung (Bronco ID: jmjung) and gave him full rights to edit, view results, and manage the survey.
+
+![Share Project window showing access granted to Jae Jung](share-proof.png)
+
+## 2. Beginning of the Qualtrics Survey
+
+This screenshot shows the opening of my survey, including the title and introductory instructions.
+
+![Beginning of the Qualtrics survey](survey-beginning.png)
+
+## 3. Middle of the Qualtrics Survey
+
+This screenshot shows a section from the middle of my survey, with questions transferred from the Word version and formatted in Qualtrics.
+
+![Middle of the Qualtrics survey](survey-middle.png)
+
+## 4. End of the Qualtrics Survey
+
+This screenshot shows the final section of my survey as it currently stands in the rough draft.
+
+![End of the Qualtrics survey](survey-end.png)
+
+## Appendix
+
+- GitHub Repo: <https://github.com/daisyxhernandez20-oss/qualtrics-m01-1>
+- GitHub Pages: <https://daisyxhernandez20-oss.github.io/qualtrics-m01-1/>
